@@ -1,6 +1,6 @@
 // Mes séances — service worker (hors connexion)
 // Après une modification de l'app, change le numéro de version ci-dessous.
-const CACHE = 'mes-seances-v3';
+const CACHE = 'mes-seances-v4';
 const ASSETS = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
